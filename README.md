@@ -1,5 +1,6 @@
-## Hi there 👋
-
+<div align="center">
+  <img src="./assets/yurim-profile-banner.svg" width="100%" alt="Welcome to Yurim's GitHub" />
+</div>
 <!--
 **Yurim-Hwang/Yurim-Hwang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
